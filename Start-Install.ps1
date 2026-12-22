@@ -1,5 +1,5 @@
 
-$Components = Join-Path $PSScriptRoot "components"
+$Components = $PSScriptRoot
 $Output = Join-Path $PSScriptRoot "ADPortal_Installer.exe"
 
 Write-Host "ADPortal Installer Builder" -ForegroundColor Cyan
