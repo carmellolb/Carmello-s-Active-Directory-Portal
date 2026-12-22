@@ -38,7 +38,7 @@ Client devices only require a compatible web browser and access to the organizat
 
 ## Installation
 
-1. Obtain the installation files from this repository or its Releases section. Run the PowerShell or batch file on the Windows Server machine with AD DS configured, using administrative privileges, to combine the files into the installer.
+1. Obtain the installation files from this repository or its Releases section. Run the PowerShell (or batch file if the PowerShell file doesn't work) on the Windows Server machine with AD DS configured, using administrative privileges, to combine the files into the installer.
 2. If the installer doesn't run itself, double click the newly created installer to run it.
 3. Enter the desired hosting URL, such as `https://portal`.
 4. Enter your Active Directory domain name (for example, `example.local`) and domain distinguished name (for example, `DC=example,DC=local`).
